@@ -3014,6 +3014,7 @@ The lithostratigraphic units originally belonging to the European Plate are nowa
 
 <rdf:Description rdf:about="https://lexic.swissgeol.ch/Lithostratigraphy/TristelFormation">
 	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:definition xml:lang="en">The Tristel Formation consists of an alternation of bluish-grey graded sandy limestone and microbreccia («Tristelkalk», resp. «Tristelbrekzie», with yellow dolomitic components) with thin claystone intercalations.</skos:definition>
 	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/LithostratigraphicUnits"/>
 	<skos:prefLabel xml:lang="de">Tristel-Formation</skos:prefLabel>
 	<skos:prefLabel xml:lang="en">Tristel Formation</skos:prefLabel>
@@ -3027,6 +3028,7 @@ The lithostratigraphic units originally belonging to the European Plate are nowa
 
 <rdf:Description rdf:about="https://lexic.swissgeol.ch/Lithostratigraphy/MinschunBreccia">
 	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:definition xml:lang="en">The Minschun Breccia is a coarse polymictic breccia developped locally at the base of the Tristel Formation in the Tasna Nappe, where this formation lies directly above the crystalline basement</skos:definition>
 	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/LithostratigraphicUnits"/>
 	<skos:prefLabel xml:lang="de">Minschun-Brekzie</skos:prefLabel>
 	<skos:prefLabel xml:lang="en">Minschun Breccia</skos:prefLabel>
@@ -13363,6 +13365,9 @@ The lithostratigraphic units originally belonging to the European Plate are nowa
 	<skos:prefLabel xml:lang="it">Formazione del Kronberg</skos:prefLabel>
 	<skos:prefLabel xml:lang="de">Kronberg-Formation</skos:prefLabel>
 	<skos:altLabel xml:lang="de">Kronberg-Nagelfluh</skos:altLabel>
+	<skos:altLabel xml:lang="en">Kronberg Conglomerate</skos:altLabel>
+	<skos:altLabel xml:lang="fr">Poudingue du Kronberg</skos:altLabel>
+	<skos:altLabel xml:lang="it">Conglomerato del Kronberg</skos:altLabel>
 	<skos:notation>15252199</skos:notation>
 	<skos:broader rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/MolasseBasin"/>
 	<skos:narrower rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/HochalpMember"/>
@@ -13937,6 +13942,9 @@ The lithostratigraphic units originally belonging to the European Plate are nowa
 	<skos:prefLabel xml:lang="fr">Formation du Gäbris</skos:prefLabel>
 	<skos:prefLabel xml:lang="it">Formazione del Gäbris</skos:prefLabel>
 	<skos:altLabel xml:lang="de">Gäbris-Nagelfluh</skos:altLabel>
+	<skos:altLabel xml:lang="en">Gäbris Conglomerate</skos:altLabel>
+	<skos:altLabel xml:lang="fr">Poudingue du Gäbris</skos:altLabel>
+	<skos:altLabel xml:lang="it">Conglomerato del Gäbris</skos:altLabel>
 	<skos:notation>15252207</skos:notation>
 	<skos:broader rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/MolasseBasin"/>
 	<skos:narrower rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/EggenMember"/>
@@ -13975,10 +13983,14 @@ The lithostratigraphic units originally belonging to the European Plate are nowa
 <rdf:Description rdf:about="https://lexic.swissgeol.ch/Lithostratigraphy/HoehronenConglomerate">
 	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
 	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/LithostratigraphicUnits"/>
-	<skos:prefLabel xml:lang="de">Höhronen-Nagelfluh</skos:prefLabel>
-	<skos:prefLabel xml:lang="en">Höhronen Conglomerate</skos:prefLabel>
-	<skos:prefLabel xml:lang="fr">Poudingue des Höhronen</skos:prefLabel>
-	<skos:prefLabel xml:lang="it">Conglomerato dei Höhronen</skos:prefLabel>
+	<skos:prefLabel xml:lang="de">Höhronen-Formation</skos:prefLabel>
+	<skos:prefLabel xml:lang="en">Höhronen Formation</skos:prefLabel>
+	<skos:prefLabel xml:lang="fr">Formation des Höhronen</skos:prefLabel>
+	<skos:prefLabel xml:lang="it">Formazione dei Höhronen</skos:prefLabel>
+	<skos:altLabel xml:lang="de">Höhronen-Nagelfluh</skos:altLabel>
+	<skos:altLabel xml:lang="en">Höhronen Conglomerate</skos:altLabel>
+	<skos:altLabel xml:lang="fr">Poudingue des Höhronen</skos:altLabel>
+	<skos:altLabel xml:lang="it">Conglomerato dei Höhronen</skos:altLabel>
 	<skos:notation>15252192</skos:notation>
 	<skos:broader rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/MolasseBasin"/>
 	<skos:narrower rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/GreitCoalHorizon"/>
@@ -15501,6 +15513,7 @@ The lithostratigraphic units originally belonging to the European Plate are nowa
 	<skos:narrower rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/ColerinConglomerate"/>
 	<adms:status>active</adms:status>
 	<skos:scope rdf:resource="https://lexic.swissgeol.ch/TectonicUnits/DransesNappe"/>
+	<intervalMetBy xmlns="http://www.w3.org/2006/time#" rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/ChetillonFormation"/>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://lexic.swissgeol.ch/Lithostratigraphy/PiemontOcean">
@@ -15915,6 +15928,7 @@ The lithostratigraphic units originally belonging to the European Plate are nowa
 
 <rdf:Description rdf:about="https://lexic.swissgeol.ch/Lithostratigraphy/FalknisBreccia">
 	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:definition xml:lang="en">The Falknis Breccia consists of a cyclical sequence of thickly bedded, polymictic breccia (characteristic brecciose Malm facies of the Falknis Nappe, rich in crystalline components and particularly developped in the lower part and at the top of the formation), calcareous sandstone and schistose, slightly siliceous limestone.</skos:definition>
 	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/LithostratigraphicUnits"/>
 	<skos:prefLabel xml:lang="de">Falknis-Brekzie</skos:prefLabel>
 	<skos:prefLabel xml:lang="en">Falknis Breccia</skos:prefLabel>
@@ -15927,6 +15941,7 @@ The lithostratigraphic units originally belonging to the European Plate are nowa
 
 <rdf:Description rdf:about="https://lexic.swissgeol.ch/Lithostratigraphy/FleckenkalkFlysch">
 	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:definition xml:lang="en">In the Falknis Nappe, the «Neokom» (so-called «Fleckenkalk-Flysch») is represented by fine-grained platy limestones, siliceous limestones and sandstones.</skos:definition>
 	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/LithostratigraphicUnits"/>
 	<skos:prefLabel xml:lang="de">Fleckenkalk-Flysch</skos:prefLabel>
 	<skos:prefLabel xml:lang="en">Fleckenkalk-Flysch</skos:prefLabel>
@@ -16049,6 +16064,7 @@ The lithostratigraphic units originally belonging to the European Plate are nowa
 
 <rdf:Description rdf:about="https://lexic.swissgeol.ch/Lithostratigraphy/JesFormation">
 	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:definition xml:lang="en">The Jes Formation consists of a thinly bedded alternation of grey chert-bearing micritic limestone («Calpionellenkalk») and graded, partly dolomitic breccia levels. Marly intercalations occur in the basal part of the unit.</skos:definition>
 	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/LithostratigraphicUnits"/>
 	<skos:prefLabel xml:lang="de">Jes-Formation</skos:prefLabel>
 	<skos:prefLabel xml:lang="en">Jes Formation</skos:prefLabel>
@@ -16211,6 +16227,7 @@ The lithostratigraphic units originally belonging to the European Plate are nowa
 
 <rdf:Description rdf:about="https://lexic.swissgeol.ch/Lithostratigraphy/PanierFormation">
 	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:definition xml:lang="en">The Panier Formation occurs as scattered, small outcrops at the base of the Falknis Nappe. It consists of greenish schistose marlstone and oily-black claystone, as well as intercalations of rusty coloured graded polymictic breccias (more prevalent towards the top of the unit, with components derived from Triassic deposits) and belemnite-bearing spaty limestones.</skos:definition>
 	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/LithostratigraphicUnits"/>
 	<skos:prefLabel xml:lang="de">Panier-Formation</skos:prefLabel>
 	<skos:prefLabel xml:lang="en">Panier Formation</skos:prefLabel>
@@ -16247,6 +16264,7 @@ The lithostratigraphic units originally belonging to the European Plate are nowa
 
 <rdf:Description rdf:about="https://lexic.swissgeol.ch/Lithostratigraphy/PlattamalaGranite">
 	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:definition xml:lang="en">The Plattamala Granite is a coarse- to medium-grained granite of the Tasna Nappe («Tasna granite»), containing greyish-white quartz, matt green plagioclase and brownish-pink to reddish potassium feldspar. It locally displays a porphyric texture.</skos:definition>
 	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/LithostratigraphicUnits"/>
 	<skos:prefLabel xml:lang="de">Plattamala-Granit</skos:prefLabel>
 	<skos:prefLabel xml:lang="en">Plattamala Granite</skos:prefLabel>
@@ -16299,6 +16317,7 @@ The lithostratigraphic units originally belonging to the European Plate are nowa
 
 <rdf:Description rdf:about="https://lexic.swissgeol.ch/Lithostratigraphy/QuarzsandsteinFlysch">
 	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:definition xml:lang="en">In the Falknis Nappe, the «Gault» (so-called «Quarzsandstein-Flysch») is represented by fine glauconite-bearing quartzitic breccias, as well as sandstones, siliceous limestones and clayey shales.</skos:definition>
 	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/LithostratigraphicUnits"/>
 	<skos:prefLabel xml:lang="de">Quarzsandstein-Flysch</skos:prefLabel>
 	<skos:prefLabel xml:lang="en">Quarzsandstein-Flysch</skos:prefLabel>
@@ -16381,6 +16400,7 @@ The lithostratigraphic units originally belonging to the European Plate are nowa
 
 <rdf:Description rdf:about="https://lexic.swissgeol.ch/Lithostratigraphy/SanaladaFormation">
 	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:definition xml:lang="en">The Sanalada Formation consists of an alternation of marlstone, schistose bluish-black limestone and calcarenitic beds. Thinly bedded sandy limestone and polymictic fine-grained breccia also occur, mainly towards the top of the unit.</skos:definition>
 	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/LithostratigraphicUnits"/>
 	<skos:prefLabel xml:lang="de">Sanalada-Formation</skos:prefLabel>
 	<skos:prefLabel xml:lang="en">Sanalada Formation</skos:prefLabel>
@@ -16489,6 +16509,7 @@ The lithostratigraphic units originally belonging to the European Plate are nowa
 
 <rdf:Description rdf:about="https://lexic.swissgeol.ch/Lithostratigraphy/SteinsbergLimestone">
 	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:definition xml:lang="en">The Steinsberg Limestone consists of light grey to variegated (mostly red or green) coarse-grained or partly brecciated echinoderm limestone, containing numerous belemnites and brachiopods. It represents a characteristic Lias facies of the Tasna Nappe.</skos:definition>
 	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/LithostratigraphicUnits"/>
 	<skos:prefLabel xml:lang="de">Steinsberg-Kalk</skos:prefLabel>
 	<skos:prefLabel xml:lang="en">Steinsberg Limestone</skos:prefLabel>
@@ -16513,6 +16534,7 @@ The lithostratigraphic units originally belonging to the European Plate are nowa
 
 <rdf:Description rdf:about="https://lexic.swissgeol.ch/Lithostratigraphy/SulzfluhLimestone">
 	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:definition xml:lang="en">The Sulzfluh Limestone is a light-grey massive micritic to finely spaty limestone (characteristic Malm facies of the Sulzfluh Nappe). Oolitic, calcarenitic or marginal reef facies also occur locally.</skos:definition>
 	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/LithostratigraphicUnits"/>
 	<skos:prefLabel xml:lang="de">Sulzfluh-Kalk</skos:prefLabel>
 	<skos:prefLabel xml:lang="en">Sulzfluh Limestone</skos:prefLabel>
@@ -17214,6 +17236,7 @@ The lithostratigraphic units originally belonging to the European Plate are nowa
 
 <rdf:Description rdf:about="https://lexic.swissgeol.ch/Lithostratigraphy/GloborotaliaBeds">
 	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:definition xml:lang="en">In the Falknis Nappe, the upper part of the Couches Rouges (so-called «Globorotalien-Schichten»), mostly grey to reddish in colour, consists of marly to clayey shale and calcareous sandstone. It contains Globigerinids and Globorotaliids (Cenozoic), as well as reworked Globotruncanids from underlying levels (Cretaceous). Fine polymictic breccias occur locally at the base in the regions where Cretaceous units are absent.</skos:definition>
 	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/LithostratigraphicUnits"/>
 	<skos:prefLabel xml:lang="de">Globorotalien-Schichten</skos:prefLabel>
 	<skos:prefLabel xml:lang="fr">Globorotalien-Schichten</skos:prefLabel>
@@ -18054,6 +18077,7 @@ The lithostratigraphic units originally belonging to the European Plate are nowa
 	<skos:broader rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/PiemontOcean"/>
 	<adms:status>active</adms:status>
 	<skos:scope rdf:resource="https://lexic.swissgeol.ch/TectonicUnits/DransesNappe"/>
+	<intervalMeets xmlns="http://www.w3.org/2006/time#" rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/BiotFormation"/>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://lexic.swissgeol.ch/Lithostratigraphy/MeinisbergSandstone">
@@ -18289,6 +18313,7 @@ The lithostratigraphic units originally belonging to the European Plate are nowa
 	<skos:broader rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/PiemontOcean"/>
 	<adms:status>active</adms:status>
 	<skos:scope rdf:resource="https://lexic.swissgeol.ch/TectonicUnits/SarineNappe"/>
+	<intervalMetBy xmlns="http://www.w3.org/2006/time#" rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/ReidigenFormation"/>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://lexic.swissgeol.ch/Lithostratigraphy/LandaizeLimestone">
@@ -18404,6 +18429,7 @@ The lithostratigraphic units originally belonging to the European Plate are nowa
 
 <rdf:Description rdf:about="https://lexic.swissgeol.ch/Lithostratigraphy/FouyetFormation">
 	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:definition xml:lang="en">The Fouyet Formation represents the basal part of the Simme Nappe. It is made of variegated (copper-red, green or grey-black) claystone and calcschist with thin beds of coarsely detrital limestone, quartzite and fine-grained sandstone, which are sometimes manganese-bearing. Lenses of microconglomerate with calcareous elements and siliceous cement are also present.</skos:definition>
 	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/LithostratigraphicUnits"/>
 	<skos:prefLabel xml:lang="de">Fouyet-Formation</skos:prefLabel>
 	<skos:prefLabel xml:lang="en">Fouyet Formation</skos:prefLabel>
@@ -19193,6 +19219,7 @@ The lithostratigraphic units originally belonging to the European Plate are nowa
 
 <rdf:Description rdf:about="https://lexic.swissgeol.ch/Lithostratigraphy/MancheFormation">
 	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:definition xml:lang="en">The Manche Formation represents the lower part of the Simme Nappe. It is made of a laminated schistose to sandy flysch (locally consisting of block-like units of the Gueyraz Complex type).</skos:definition>
 	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/LithostratigraphicUnits"/>
 	<skos:prefLabel xml:lang="de">Manche-Formation</skos:prefLabel>
 	<skos:prefLabel xml:lang="en">Manche Formation</skos:prefLabel>
@@ -19207,6 +19234,7 @@ The lithostratigraphic units originally belonging to the European Plate are nowa
 
 <rdf:Description rdf:about="https://lexic.swissgeol.ch/Lithostratigraphy/LamperehubelSandstone">
 	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:definition xml:lang="en">The Lamperehubel Sandstone designates thick-bedded calcareous sandstones of the Manche Formation, containing dolomitic and siliciclastic elements.</skos:definition>
 	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/LithostratigraphicUnits"/>
 	<skos:prefLabel xml:lang="de">Lamperehubel-Sandstein</skos:prefLabel>
 	<skos:prefLabel xml:lang="en">Lamperehubel Sandstone</skos:prefLabel>
@@ -19219,6 +19247,7 @@ The lithostratigraphic units originally belonging to the European Plate are nowa
 
 <rdf:Description rdf:about="https://lexic.swissgeol.ch/Lithostratigraphy/WeissenburgFlysch">
 	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:definition xml:lang="en">The Weissenburg Flysch is made of decimetre-thick beds of calcareous conglomerate, calcareous and dolomitic sandstone with an ochre-yellow patina, as well as subordinate marlstone and limestone. The conglomeratic layers contain pebbles of dolomite, aptychus limestone, calpionella limestone, radiolarites and, rarely, ophiolites. This unit may represent a distal equivalent of the Gueyraz Complex.</skos:definition>
 	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/LithostratigraphicUnits"/>
 	<skos:prefLabel xml:lang="de">Weissenburg-Flysch</skos:prefLabel>
 	<skos:prefLabel xml:lang="en">Weissenburg Flysch</skos:prefLabel>
@@ -19566,6 +19595,7 @@ The lithostratigraphic units originally belonging to the European Plate are nowa
 
 <rdf:Description rdf:about="https://lexic.swissgeol.ch/Lithostratigraphy/PerrieresFormation">
 	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:definition xml:lang="en">The Perrières Formation represents the lower part of the Gets Nappe. It is made of a chaotic mélange («wildflysch») comprising claystone, fine-grained limestone, sandstone and clayey shale, as well as radiolaritic, ophiolitic and granitic slabs.</skos:definition>
 	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/LithostratigraphicUnits"/>
 	<skos:prefLabel xml:lang="de">Perrières-Formation</skos:prefLabel>
 	<skos:prefLabel xml:lang="en">Perrières Formation</skos:prefLabel>
@@ -19726,10 +19756,12 @@ The lithostratigraphic units originally belonging to the European Plate are nowa
 	<skos:broader rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/PiemontOcean"/>
 	<adms:status>active</adms:status>
 	<skos:scope rdf:resource="https://lexic.swissgeol.ch/TectonicUnits/SarineNappe"/>
+	<intervalMeets xmlns="http://www.w3.org/2006/time#" rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/EstavannensFlysch"/>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://lexic.swissgeol.ch/Lithostratigraphy/RodomontsFormation">
 	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:definition xml:lang="en">The Rodomonts Formation represents the upper part of the Simme Nappe. It is made of sandy to shaly flysch, characterised by polymictic conglomeratic intercalations (Mocausa Conglomerate).</skos:definition>
 	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/LithostratigraphicUnits"/>
 	<skos:prefLabel xml:lang="de">Rodomonts-Formation</skos:prefLabel>
 	<skos:prefLabel xml:lang="en">Rodomonts Formation</skos:prefLabel>
@@ -19908,6 +19940,7 @@ The lithostratigraphic units originally belonging to the European Plate are nowa
 
 <rdf:Description rdf:about="https://lexic.swissgeol.ch/Lithostratigraphy/HundsrueggFormation">
 	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:definition xml:lang="en">The Hundsrügg Formation represents the upper part of the Gets Nappe. It ia made of a sandy to conglomeratic flysch, with mica-rich, platy to thick-bedded sandstone and conglomeratic interbeds.</skos:definition>
 	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/LithostratigraphicUnits"/>
 	<skos:prefLabel xml:lang="de">Hundsrügg-Formation</skos:prefLabel>
 	<skos:prefLabel xml:lang="en">Hundsrügg Formation</skos:prefLabel>
@@ -20060,6 +20093,7 @@ The lithostratigraphic units originally belonging to the European Plate are nowa
 
 <rdf:Description rdf:about="https://lexic.swissgeol.ch/Lithostratigraphy/MocausaConglomerate">
 	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:definition xml:lang="en">The Mocausa Conglomerate designates characteristic polymictic conglomeratic intercalations occuring in the sandy Rodomonts Formation (upper part of the Simme Nappe). The pebbles are well-rounded carbonate and siliceous (radiolarite) rocks of South Alpine origin.</skos:definition>
 	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/LithostratigraphicUnits"/>
 	<skos:prefLabel xml:lang="de">Mocausa-Nagelfluh</skos:prefLabel>
 	<skos:prefLabel xml:lang="en">Mocausa Conglomerate</skos:prefLabel>
@@ -20753,6 +20787,7 @@ The lithostratigraphic units originally belonging to the European Plate are nowa
 
 <rdf:Description rdf:about="https://lexic.swissgeol.ch/Lithostratigraphy/TissotaMelange">
 	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:definition xml:lang="en">The Tissota Mélange is a chaotic intervall found at the top of the lower part of the Simme Nappe. It is made of argilite and black or variegated marlstone surrounding exotic blocks or composite fragments (Gueyraz Complex).</skos:definition>
 	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/LithostratigraphicUnits"/>
 	<skos:prefLabel xml:lang="de">Tissota-Melange</skos:prefLabel>
 	<skos:prefLabel xml:lang="en">Tissota Mélange</skos:prefLabel>
@@ -20766,6 +20801,7 @@ The lithostratigraphic units originally belonging to the European Plate are nowa
 
 <rdf:Description rdf:about="https://lexic.swissgeol.ch/Lithostratigraphy/GueyrazComplex">
 	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:definition xml:lang="en">The Gueyraz Complex represents a more or less dissociated Mesozoic pelagic sequence (radiolarites, etc.) of Austroalpine to South Alpine affinity, incorporated as slabs into the Tissota Mélnage (Simme Nappe).</skos:definition>
 	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/LithostratigraphicUnits"/>
 	<skos:prefLabel xml:lang="de">Gueyraz-Komplex</skos:prefLabel>
 	<skos:prefLabel xml:lang="en">Gueyraz Complex</skos:prefLabel>
@@ -20783,6 +20819,7 @@ The lithostratigraphic units originally belonging to the European Plate are nowa
 
 <rdf:Description rdf:about="https://lexic.swissgeol.ch/Lithostratigraphy/GueyrazForaminiferenschichten">
 	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:definition xml:lang="en">The «Foraminiferenschichten» are alternating layers of limestone (more or less clayey, rarely siliceous) and schistose marlstone found in the uppermost part of the Gueyraz Complex (Tissota Melange, Simme Nappe). The unit as a whole may have a greenish, beige, grey-black or even reddish hue. The stratification is scarcely distinguishable</skos:definition>
 	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/LithostratigraphicUnits"/>
 	<skos:prefLabel xml:lang="en">«Foraminiferenschichten»</skos:prefLabel>
 	<skos:prefLabel xml:lang="de">«Foraminiferenschichten»</skos:prefLabel>
@@ -20793,6 +20830,7 @@ The lithostratigraphic units originally belonging to the European Plate are nowa
 
 <rdf:Description rdf:about="https://lexic.swissgeol.ch/Lithostratigraphy/GueyrazAptychenkalk">
 	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:definition xml:lang="en">The «Aptychenkalk» of the Gueyraz Complex (Tissota Melange, Simme Nappe) consists of a light grey to beige micritic limestone, sometimes mottled du to bioturbation, often heavily tectonised, folded and fractured. Lenses of black flint occur sporadically, as well as local conglomeratic beds with reworked material (radiolarite and aptychus limestone).</skos:definition>
 	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/LithostratigraphicUnits"/>
 	<skos:prefLabel xml:lang="en">«Aptychenkalk»</skos:prefLabel>
 	<skos:prefLabel xml:lang="de">«Aptychenkalk»</skos:prefLabel>
@@ -20803,6 +20841,7 @@ The lithostratigraphic units originally belonging to the European Plate are nowa
 
 <rdf:Description rdf:about="https://lexic.swissgeol.ch/Lithostratigraphy/GueyrazRadiolarit">
 	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:definition xml:lang="en">The «Radiolarit» of the Gueyraz Complex (Tissota Melange, Simme Nappe) consists of a green radiolarite with a glassy appearance, often exhibiting undulating or lenticular bedding. Red varieties with low carbonate content and glassy siliceous bands are also present, particularly in the upper part of the series.</skos:definition>
 	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/LithostratigraphicUnits"/>
 	<skos:prefLabel xml:lang="en">«Radiolarite»</skos:prefLabel>
 	<skos:prefLabel xml:lang="de">«Radiolarit»</skos:prefLabel>
@@ -20813,6 +20852,7 @@ The lithostratigraphic units originally belonging to the European Plate are nowa
 
 <rdf:Description rdf:about="https://lexic.swissgeol.ch/Lithostratigraphy/GueyrazFilamentkalk">
 	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:definition xml:lang="en">The «Filamentkalk» of the Gueyraz Complex (Tissota Melange, Simme Nappe) consists of alternating layers of dark marlstone and mottled (bioturbated) clayey and siliceous limestone with a brown-grey fracture surface.</skos:definition>
 	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/LithostratigraphicUnits"/>
 	<skos:prefLabel xml:lang="en">«Filamentkalk»</skos:prefLabel>
 	<skos:prefLabel xml:lang="de">«Filamentkalk»</skos:prefLabel>
@@ -20823,6 +20863,7 @@ The lithostratigraphic units originally belonging to the European Plate are nowa
 
 <rdf:Description rdf:about="https://lexic.swissgeol.ch/Lithostratigraphy/GueyrazSpatkalk">
 	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:definition xml:lang="en">The «Spatkalk» of the Gueyraz Complex (Tissota Melange, Simme Nappe) consists of spathic limestone.</skos:definition>
 	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/LithostratigraphicUnits"/>
 	<skos:prefLabel xml:lang="en">«Spatkalk»</skos:prefLabel>
 	<skos:prefLabel xml:lang="de">«Spatkalk»</skos:prefLabel>
@@ -22586,6 +22627,7 @@ The lithostratigraphic units originally belonging to the European Plate are nowa
 
 <rdf:Description rdf:about="https://lexic.swissgeol.ch/Lithostratigraphy/GetsComplex">
 	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:definition xml:lang="en">The Gets Ophiolite consists of lenses of serpentinite, gabbro, basalt and diabase found in the Perrières Formation (lower part of the Gets Nappe).</skos:definition>
 	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/LithostratigraphicUnits"/>
 	<skos:prefLabel xml:lang="en">Gets Ophiolitic Complex</skos:prefLabel>
 	<skos:prefLabel xml:lang="fr">Complexe ophiolitique des Gets</skos:prefLabel>
@@ -22619,6 +22661,126 @@ The lithostratigraphic units originally belonging to the European Plate are nowa
 	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/BiotFormation"/>
 	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/ColerinConglomerate"/>
 	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/ChetillonFormation"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://lexic.swissgeol.ch/Lithostratigraphy/LiSt_Simme">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Collection"/>
+	<skos:prefLabel xml:lang="en">Lithostratigraphy of the Simme Nappe</skos:prefLabel>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/FouyetFormation"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/MancheFormation"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/LamperehubelSandstone"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/WeissenburgFlysch"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/RodomontsFormation"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/MocausaConglomerate"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/TissotaMelange"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/GueyrazComplex"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/GueyrazForaminiferenschichten"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/GueyrazAptychenkalk"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/GueyrazRadiolarit"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/GueyrazFilamentkalk"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/GueyrazSpatkalk"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://lexic.swissgeol.ch/Lithostratigraphy/LiSt_Gets">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Collection"/>
+	<skos:prefLabel xml:lang="en">Lithostratigraphy of the Gets Nappe</skos:prefLabel>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/PerrieresFormation"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/HundsrueggFormation"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/GetsComplex"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://lexic.swissgeol.ch/Lithostratigraphy/LiSt_Falknis">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Collection"/>
+	<skos:prefLabel xml:lang="en">Lithostratigraphy of the Falknis Nappe</skos:prefLabel>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/TristelFormation"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/FalknisBreccia"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/FleckenkalkFlysch"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/JesFormation"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/PanierFormation"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/QuarzsandsteinFlysch"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/SanaladaFormation"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/GloborotaliaBeds"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://lexic.swissgeol.ch/Lithostratigraphy/LiSt_Sulzfluh">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Collection"/>
+	<skos:prefLabel xml:lang="en">Lithostratigraphy of the Sulzlfuh Nappe</skos:prefLabel>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/TristelFormation"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/FleckenkalkFlysch"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/QuarzsandsteinFlysch"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/SulzfluhLimestone"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/GloborotaliaBeds"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://lexic.swissgeol.ch/Lithostratigraphy/LiSt_Tasna">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Collection"/>
+	<skos:prefLabel xml:lang="en">Lithostratigraphy of the Tsana Nappe</skos:prefLabel>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/TristelFormation"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/FleckenkalkFlysch"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/PlattamalaGranite"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/QuarzsandsteinFlysch"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/SteinsbergLimestone"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/GloborotaliaBeds"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://lexic.swissgeol.ch/Lithostratigraphy/LiSt_JuraCH">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Collection"/>
+	<skos:prefLabel xml:lang="en">Lithostratigraphy of the Swiss Jura Mountains</skos:prefLabel>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/BalsthalFormation"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/BurghornFormation"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/ChambotteFormation"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/CourgenayFormation"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/DinkelbergFormation"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/EtiolletsFormation"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/GoldbergFormation"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/GrandEssertFormation"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/Hauptrogenstein"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/IfenthalFormation"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/KaiseraugstFormation"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/KlettgauFormation"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/KlingnauFormation"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/NarlayFormation"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/OpalinusClay"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/PasswangFormation"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/PerteDuRhoneFormation"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/PichouxFormation"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/ReuchenetteFormation"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/RocherDesHirondellesFormation"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/SchinznachFormation"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/StaffeleggFormation"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/TwannbachFormation"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/VelleratFormation"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/VilligenFormation"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/VionsFormation"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/VuacheFormation"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/WeiachFormation"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/WeitenauFormation"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/WildeggFormation"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/ZeglingenFormation"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/BaenkerjochFormation"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/BaerschwilFormation"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/GorgesDeLOrbeFormation"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/GuensbergFormation"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/StUrsanneFormation"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/HauteriveMember"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/NeuchatelMember"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/BirmenstorfMember"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/EffingenMember"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://lexic.swissgeol.ch/Lithostratigraphy/LiSt_Breccia">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Collection"/>
+	<skos:prefLabel xml:lang="en">Lithostratigraphy of the Breccia Nappe</skos:prefLabel>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/BonaveFormation"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/ChumiFormation"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/JouxVerteFormation"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/ObereBrekzie"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/ObereSchiefer"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/UntereBrekzie"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/UntereSchiefer"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/MattesMelange"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/InfrabrecheMelange"/>
+	<skos:member rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/ChaltebrunneBreccia"/>
 </rdf:Description>
 
 </rdf:RDF>
