@@ -13045,13 +13045,19 @@ The lithostratigraphic units originally belonging to the European Plate are nowa
 
 <rdf:Description rdf:about="https://lexic.swissgeol.ch/Lithostratigraphy/SornetanMember">
 	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
-	<skos:definition xml:lang="en">Malm of the Swiss Jura Mountains.</skos:definition>
+	<rdfs:isDefinedBy xml:lang="en">The type section of the Sornetan Member, with only the upper boundary outcropping (RG314 in Gygi 2000b, plate 21) is situated on the eastern side of the Sorne River in the Pichoux Gorges, from coordinates 2584150/1237230 to coordinates 2584170/1237220.</rdfs:isDefinedBy>
+	<rdfs:isDefinedBy xml:lang="en">The reference section of the whole Sornetan Member (RG306 in Gygi 2000b, plate 31) was situated in the Hinter Chestel clay pit (now largely filled with waste dump) at coordinates 2599550/1249500.</rdfs:isDefinedBy>
+	<rdfs:isDefinedBy xml:lang="en">The name of the unit refers to the village of Sornetan (BE) - Petit-Val, 1,5 km to the SW of the actual outcrops.</rdfs:isDefinedBy>
+	<skos:definition xml:lang="en">In the middle to upper part of the Bärschwil Formation (Lower Malm of the Swiss Jura Mountains), the Sornetan Member consists of grey, quartz-bearing marly claystone, with layers of calcareous concretions (max. diameter 30 cm) becoming more abundant towards the top of the unit. True siliceous «chailles» (= chert nodules) only ocur in the overlying Liesberg Member, where fossils of hermatypic corals also first appear.</skos:definition>
 	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/LithostratigraphicUnits"/>
 	<skos:prefLabel xml:lang="de">Sornetan-Member</skos:prefLabel>
 	<skos:prefLabel xml:lang="en">Sornetan Member</skos:prefLabel>
 	<skos:prefLabel xml:lang="fr">Membre de Sornetan</skos:prefLabel>
 	<skos:prefLabel xml:lang="it">Membro di Sornetan</skos:prefLabel>
 	<skos:notation>15251141</skos:notation>
+	<skos:historyNote xml:lang="fr">«Terrain à chailles» auct.</skos:historyNote>
+	<skos:historyNote xml:lang="fr">Membre de Sornetan (Aufranc et al. 2017)</skos:historyNote>
+	<skos:historyNote xml:lang="en">Sornetan Member (Gygi 2000b p.53, Gygi 2000c p.140)</skos:historyNote>
 	<skos:broader rdf:resource="https://lexic.swissgeol.ch/Lithostratigraphy/BaerschwilFormation"/>
 	<adms:status>active</adms:status>
 </rdf:Description>
